@@ -1,0 +1,6 @@
+*
+!backend/dist
+
+# Local runtime data
+backend/dist/config
+backend/dist/db
