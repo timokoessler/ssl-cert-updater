@@ -128,6 +128,7 @@ export async function requestLetsEncryptCert(
 
         // Create CSR
         const [key, csr] = await acme.crypto.createCsr({
+            keySize: 4096,
             commonName: commonName,
             altNames: uniqueDomains,
         });
