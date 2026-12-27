@@ -4,7 +4,7 @@ A tool to automatically issue Let's Encrypt wildcard SSL certificates and deploy
 After the initial setup nearly any action can be done through the web UI.
 
 > [!WARNING]  
-> This software is going to be deprecated in the future. I recommend running it only behind a IP whitelist. This software was previously a internal tool of a company and the ui is only available in German.
+> This software is deprecated. I recommend using `dns-persist-01` with a acme client like acme.sh instead. If you still run this, use it only behind a IP whitelist.
 
 ## License
 
